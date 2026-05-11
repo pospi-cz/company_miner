@@ -1,0 +1,4 @@
+SocksPort 9060
+ControlPort 9061
+DataDirectory c:/Users/Jan.Pospisil/.tor6
+CookieAuthentication 1

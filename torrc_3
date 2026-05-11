@@ -1,0 +1,4 @@
+SocksPort 9054
+ControlPort 9055
+DataDirectory c:/Users/Jan.Pospisil/.tor3
+CookieAuthentication 1

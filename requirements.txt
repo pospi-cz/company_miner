@@ -1,0 +1,5 @@
+beautifulsoup4==4.13.3
+fake-useragent==2.1.0
+PySocks==1.7.1
+requests==2.32.3
+stem>=1.8

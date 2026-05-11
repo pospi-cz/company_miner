@@ -1,0 +1,10 @@
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_1" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_2" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_3" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_4" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_5" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_6" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_7" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_8" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_9" &
+"c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Tor\tor.exe" -f "c:\Users\Jan.Pospisil\Desktop\Tor Browser\Browser\TorBrowser\Data\Tor\torrc_10" &
